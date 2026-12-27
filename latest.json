@@ -1,9 +1,77 @@
 {
-  "version": "0.1.3",
-  "url": "https://github.com/gustavo2016-sudo/obskura/releases/download/v0.1.3/Obskura-0.1.3-x64.msi",
-  "sha256": "d691e90f2d554fe2d758ce808ae7675a9ac5e1c3ab61c77027e5ee22ec351a62",
-  "signature": "31e17aa91ad52089c1fec1e3ff320a5a96c7e3a9ec169f64b5994bd137f137eb420669879b2c5e24ffd9cd13f0d69bef46af275550edcf659414fee761c09000",
+  "version": "0.1.4",
+  "url": "https://github.com/gustavo2016-sudo/obskura/releases/download/v0.1.4/Obskura-0.1.4-x64.msi",
+  "sha256": "6bf8559747b37efb2ad5fea3291787a93a2ea64d52630fc3732529dc80111760",
+  "signature": "9258b16d415e2f085cb48c686f4fa8dc17a3f1cef8dfa845265bcdfde9afa07936138ec54b975d591fe9593c35966cb54bfb3b248e52c5ac3cdd45da5fdf5404",
   "changes": {
+    "0.1.4": {
+      "English": [
+        "New Clips panel, in the View menu: your latest videos, to open, rename or delete.",
+        "A sound says that a clip was saved. Its volume is on the Recording page of Settings.",
+        "Import Settings, in the File menu, brings back settings you exported.",
+        "Updating no longer needs the replay buffer to be stopped first."
+      ],
+      "PortugueseBrazil": [
+        "Novo painel Clipes, no menu Exibir: seus v\u00eddeos mais recentes, para abrir, renomear ou apagar.",
+        "Um som avisa que o clipe foi salvo. O volume fica na p\u00e1gina Grava\u00e7\u00e3o das configura\u00e7\u00f5es.",
+        "Importar configura\u00e7\u00f5es, no menu Arquivo, traz de volta as configura\u00e7\u00f5es que voc\u00ea exportou.",
+        "Para atualizar, n\u00e3o \u00e9 mais preciso parar o buffer antes."
+      ],
+      "Spanish": [
+        "Nuevo panel Clips, en el men\u00fa Ver: tus v\u00eddeos m\u00e1s recientes, para abrirlos, cambiarles el nombre o borrarlos.",
+        "Un sonido avisa de que se guard\u00f3 un clip. Su volumen est\u00e1 en la p\u00e1gina Grabaci\u00f3n de los ajustes.",
+        "Importar ajustes, en el men\u00fa Archivo, recupera los ajustes que exportaste.",
+        "Para actualizar ya no hace falta detener antes el b\u00fafer."
+      ],
+      "German": [
+        "Neuer Bereich Clips im Men\u00fc Ansicht: deine neuesten Videos zum \u00d6ffnen, Umbenennen oder L\u00f6schen.",
+        "Ein Ton meldet, dass ein Clip gespeichert wurde. Die Lautst\u00e4rke steht in den Einstellungen unter Aufnahme.",
+        "Einstellungen importieren im Men\u00fc Datei holt exportierte Einstellungen zur\u00fcck.",
+        "Zum Aktualisieren muss der Replay-Puffer nicht mehr gestoppt werden."
+      ],
+      "French": [
+        "Nouveau panneau Clips, dans le menu Affichage : vos derni\u00e8res vid\u00e9os, \u00e0 ouvrir, renommer ou supprimer.",
+        "Un son indique qu\u2019un clip a \u00e9t\u00e9 enregistr\u00e9. Son volume se r\u00e8gle dans la page Enregistrement des r\u00e9glages.",
+        "Importer les r\u00e9glages, dans le menu Fichier, reprend des r\u00e9glages export\u00e9s.",
+        "Il n\u2019est plus n\u00e9cessaire d\u2019arr\u00eater le tampon pour mettre \u00e0 jour."
+      ],
+      "Italian": [
+        "Nuovo pannello Clip, nel menu Visualizza: i tuoi video pi\u00f9 recenti, da aprire, rinominare o eliminare.",
+        "Un suono avvisa che una clip \u00e8 stata salvata. Il volume \u00e8 nella pagina Registrazione delle impostazioni.",
+        "Importa impostazioni, nel menu File, recupera le impostazioni esportate.",
+        "Per aggiornare non serve pi\u00f9 fermare prima il buffer."
+      ],
+      "Polish": [
+        "Nowy panel Klipy w menu Widok: najnowsze filmy, kt\u00f3re mo\u017cna otworzy\u0107, przemianowa\u0107 lub usun\u0105\u0107.",
+        "D\u017awi\u0119k informuje o zapisaniu klipu. G\u0142o\u015bno\u015b\u0107 ustawisz na stronie Nagrywanie w ustawieniach.",
+        "Importuj ustawienia w menu Plik przywraca wyeksportowane ustawienia.",
+        "Aktualizacja nie wymaga ju\u017c zatrzymania bufora."
+      ],
+      "Russian": [
+        "\u041d\u043e\u0432\u0430\u044f \u043f\u0430\u043d\u0435\u043b\u044c \u00ab\u041a\u043b\u0438\u043f\u044b\u00bb \u0432 \u043c\u0435\u043d\u044e \u00ab\u0412\u0438\u0434\u00bb: \u043f\u043e\u0441\u043b\u0435\u0434\u043d\u0438\u0435 \u0432\u0438\u0434\u0435\u043e, \u043a\u043e\u0442\u043e\u0440\u044b\u0435 \u043c\u043e\u0436\u043d\u043e \u043e\u0442\u043a\u0440\u044b\u0442\u044c, \u043f\u0435\u0440\u0435\u0438\u043c\u0435\u043d\u043e\u0432\u0430\u0442\u044c \u0438\u043b\u0438 \u0443\u0434\u0430\u043b\u0438\u0442\u044c.",
+        "\u0417\u0432\u0443\u043a \u0441\u043e\u043e\u0431\u0449\u0430\u0435\u0442, \u0447\u0442\u043e \u043a\u043b\u0438\u043f \u0441\u043e\u0445\u0440\u0430\u043d\u0451\u043d. \u0413\u0440\u043e\u043c\u043a\u043e\u0441\u0442\u044c \u0437\u0430\u0434\u0430\u0451\u0442\u0441\u044f \u0432 \u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0430\u0445 \u043d\u0430 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435 \u0437\u0430\u043f\u0438\u0441\u0438.",
+        "\u00ab\u0418\u043c\u043f\u043e\u0440\u0442\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438\u00bb \u0432 \u043c\u0435\u043d\u044e \u00ab\u0424\u0430\u0439\u043b\u00bb \u0432\u043e\u0437\u0432\u0440\u0430\u0449\u0430\u0435\u0442 \u044d\u043a\u0441\u043f\u043e\u0440\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u044b\u0435 \u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438.",
+        "\u0414\u043b\u044f \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f \u0431\u043e\u043b\u044c\u0448\u0435 \u043d\u0435 \u043d\u0443\u0436\u043d\u043e \u043e\u0441\u0442\u0430\u043d\u0430\u0432\u043b\u0438\u0432\u0430\u0442\u044c \u0431\u0443\u0444\u0435\u0440."
+      ],
+      "Japanese": [
+        "\u8868\u793a\u30e1\u30cb\u30e5\u30fc\u306b\u30af\u30ea\u30c3\u30d7\u30d1\u30cd\u30eb\u3092\u8ffd\u52a0\u3057\u307e\u3057\u305f\u3002\u6700\u65b0\u306e\u52d5\u753b\u3092\u958b\u3044\u305f\u308a\u3001\u540d\u524d\u3092\u5909\u66f4\u3057\u305f\u308a\u3001\u524a\u9664\u3057\u305f\u308a\u3067\u304d\u307e\u3059\u3002",
+        "\u30af\u30ea\u30c3\u30d7\u304c\u4fdd\u5b58\u3055\u308c\u308b\u3068\u97f3\u3067\u304a\u77e5\u3089\u305b\u3057\u307e\u3059\u3002\u97f3\u91cf\u306f\u8a2d\u5b9a\u306e\u9332\u753b\u30da\u30fc\u30b8\u3067\u5909\u66f4\u3067\u304d\u307e\u3059\u3002",
+        "\u30d5\u30a1\u30a4\u30eb\u30e1\u30cb\u30e5\u30fc\u306e\u300c\u8a2d\u5b9a\u3092\u30a4\u30f3\u30dd\u30fc\u30c8\u300d\u3067\u3001\u30a8\u30af\u30b9\u30dd\u30fc\u30c8\u3057\u305f\u8a2d\u5b9a\u3092\u8aad\u307f\u8fbc\u3081\u307e\u3059\u3002",
+        "\u30a2\u30c3\u30d7\u30c7\u30fc\u30c8\u524d\u306b\u30ea\u30d7\u30ec\u30a4\u30d0\u30c3\u30d5\u30a1\u3092\u505c\u6b62\u3059\u308b\u5fc5\u8981\u304c\u306a\u304f\u306a\u308a\u307e\u3057\u305f\u3002"
+      ],
+      "ChineseSimplified": [
+        "\u201c\u89c6\u56fe\u201d\u83dc\u5355\u4e2d\u65b0\u589e\u7247\u6bb5\u9762\u677f\uff1a\u53ef\u6253\u5f00\u3001\u91cd\u547d\u540d\u6216\u5220\u9664\u6700\u8fd1\u7684\u89c6\u9891\u3002",
+        "\u4fdd\u5b58\u7247\u6bb5\u540e\u4f1a\u64ad\u653e\u63d0\u793a\u97f3\uff0c\u97f3\u91cf\u53ef\u5728\u8bbe\u7f6e\u7684\u5f55\u5236\u9875\u9762\u8c03\u6574\u3002",
+        "\u201c\u6587\u4ef6\u201d\u83dc\u5355\u4e2d\u7684\u201c\u5bfc\u5165\u8bbe\u7f6e\u201d\u53ef\u6062\u590d\u5bfc\u51fa\u7684\u8bbe\u7f6e\u3002",
+        "\u66f4\u65b0\u524d\u4e0d\u518d\u9700\u8981\u505c\u6b62\u56de\u653e\u7f13\u51b2\u3002"
+      ],
+      "ChineseTraditional": [
+        "\u300c\u6aa2\u8996\u300d\u9078\u55ae\u4e2d\u65b0\u589e\u7247\u6bb5\u9762\u677f\uff1a\u53ef\u958b\u555f\u3001\u91cd\u65b0\u547d\u540d\u6216\u522a\u9664\u6700\u8fd1\u7684\u5f71\u7247\u3002",
+        "\u5132\u5b58\u7247\u6bb5\u5f8c\u6703\u64ad\u653e\u63d0\u793a\u97f3\uff0c\u97f3\u91cf\u53ef\u5728\u8a2d\u5b9a\u7684\u9304\u88fd\u9801\u9762\u8abf\u6574\u3002",
+        "\u300c\u6a94\u6848\u300d\u9078\u55ae\u4e2d\u7684\u300c\u532f\u5165\u8a2d\u5b9a\u300d\u53ef\u9084\u539f\u532f\u51fa\u7684\u8a2d\u5b9a\u3002",
+        "\u66f4\u65b0\u524d\u4e0d\u518d\u9700\u8981\u505c\u6b62\u91cd\u64ad\u7de9\u885d\u3002"
+      ]
+    },
     "0.1.3": {
       "English": [
         "Arrange the window your way: drag a panel by its title, resize it by its edge, and hide or lock panels from the View menu.",
